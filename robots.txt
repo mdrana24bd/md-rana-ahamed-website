@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mdranaahamed.vercel.app/sitemap.xml
